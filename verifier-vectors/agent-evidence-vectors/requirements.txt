@@ -1,2 +1,3 @@
-agent-evidence-vectors==0.24.0 \
-    --hash=sha256:bc8c5785dc9768676361151a4ca2fb4dc1d9bd5a22a67381f6db7adda014539d
+agent-evidence-vectors==0.39.0 \
+    --hash=sha256:5f0a917cd263d5b48ea77488fe2e627dbc039a488d1a2d9bd29e6dc84ed4a794 \
+    --hash=sha256:a385488f68b5a856e04b1bc7412d12e1ae4c63ec1bcd20c823ff459cfc1fe9d0
